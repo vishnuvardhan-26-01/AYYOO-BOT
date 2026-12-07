@@ -1,0 +1,19 @@
+node_modules/
+dist/
+coverage/
+
+# local runtime data (SQLite database, WAL files, logs)
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# editor / OS
+.DS_Store
+Thumbs.db
